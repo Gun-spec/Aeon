@@ -15,6 +15,7 @@
 ;   Stage 2 is loaded at segment 0x0800 (phys 0x8000)
 ;   Kernel is loaded at segment 0x1000 (phys 0x10000)
 ;   MBR reads all sectors at once to 0x8000, then Stage 2
+;   copies the kernel portion to 0x10000 during setup.
 
 [bits 16]
 [org 0x7C00]
